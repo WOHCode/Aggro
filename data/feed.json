@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-07T21:32:55.580Z",
+  "generatedAt": "2026-12-08T10:22:46.124Z",
   "count": 8,
   "items": [
+    {
+      "source": "dazed",
+      "sourceUrl": "https://www.dazeddigital.com/rss",
+      "title": "In pictures: 10 photographers explore the power and pain of womanhood",
+      "link": "https://www.dazeddigital.com/art-photography/article/71480/1/what-we-summon-venetia-scott-elizaveta-porodina-exhibition-photography-london?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-10-photographers-explore-the-power-and-pain-of-womanhood",
+      "date": "2026-12-08T09:00:00.000Z",
+      "timestamp": 1796720400000,
+      "excerpt": "During the European witch hunts of the early modern period, accusations of secret gatherings helped fuel the idea that witches were conspiring against the established religious and social order. Women who stepped outside the roles expected of them were often cast as dangerous,...",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461053.jpg"
+    },
     {
       "source": "dazed",
       "sourceUrl": "https://www.dazeddigital.com/rss",
@@ -71,16 +81,6 @@
       "timestamp": 1796392920000,
       "excerpt": "Nathan Fielder and Lance Oppenheim’s You Can See Everything, their documentary about the last days before Theranos founder Elizabeth Holmes went to prison, is a staggering and singular cinematic experience. The three-hour, semi-unscripted docudrama is packing out cinemas acros...",
       "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460935.jpeg"
-    },
-    {
-      "source": "dazed",
-      "sourceUrl": "https://www.dazeddigital.com/rss",
-      "title": "‘I want to inspire people’: Meet New York City’s latest Dazed Club Curators",
-      "link": "https://www.dazeddigital.com/life-culture/article/71458/1/i-want-to-inspire-people-meet-new-york-city-s-latest-dazed-club-curators?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=i-want-to-inspire-people-meet-new-york-city-s-latest-dazed-club-curators",
-      "date": "2026-12-04T14:00:00.000Z",
-      "timestamp": 1796392800000,
-      "excerpt": "It’s not easy to make it as a creative in a place like NYC. But when you find your people, it’s easy to forget the high rents, hostile landlords and intense competition – at least for the evening. Dazed Club is all about making these kinds of connections, and one way it does t...",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460661.png"
     }
   ]
 }
