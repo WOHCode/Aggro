@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-17T14:56:51.726Z",
+  "generatedAt": "2026-12-17T20:23:45.440Z",
   "count": 8,
   "items": [
+    {
+      "source": "dazed",
+      "sourceUrl": "https://www.dazeddigital.com/rss",
+      "title": "Electronic duo Overmono on scoring GTA VI and producing Pure Devotion",
+      "link": "https://www.dazeddigital.com/music/article/71501/1/electronic-duo-overmono-score-gtavi-producing-pure-devotion-bacardi-a-cold-wall?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=electronic-duo-overmono-on-scoring-gta-vi-and-producing-pure-devotion",
+      "date": "2026-12-17T15:23:00.000Z",
+      "timestamp": 1797520980000,
+      "excerpt": "Overmono have had a busy few years since the release of their debut album, Good Lies, in 2023. Besides spending time on the road, the electronic duo – made up of Welsh brothers Tom and Ed Russell – made pitstops at secluded studios in Spain and Iceland to work on their most re...",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460233.jpg"
+    },
     {
       "source": "dazed",
       "sourceUrl": "https://www.dazeddigital.com/rss",
@@ -71,16 +81,6 @@
       "timestamp": 1797422940000,
       "excerpt": "Just over two years ago, I walked upstairs to a Stay Peckish night at Rough Trade in Liverpool’s city centre. At that point, I’d spent the last 18 months keeping an eye on – and writing about – the nascent Scouse rap scene, an emerging art form in a city that’s traditionally a...",
       "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461714.jpeg"
-    },
-    {
-      "source": "dazed",
-      "sourceUrl": "https://www.dazeddigital.com/rss",
-      "title": "10 years of Kiko Kostadinov: ‘Chasing acknowledgement is very risky’",
-      "link": "https://www.dazeddigital.com/fashion/article/71544/1/kiko-kostadinov-laura-deanna-fanning-10-year-anniversary-winter-2026-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-years-of-kiko-kostadinov-chasing-acknowledgement-is-very-risky",
-      "date": "2026-12-16T11:54:00.000Z",
-      "timestamp": 1797422040000,
-      "excerpt": "Picture this: it’s 2015, and London is experiencing an unseasonably warm November. Two scrawny twentysomethings sit huddled over a Dictaphone in the Pret a Manger by Old Street station. One is Ted Stansfield, a fashion writer at Dazed; the other is Kiko Kostadinov, a fashion d...",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461681.jpg"
     }
   ]
 }
