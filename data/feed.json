@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-18T14:47:24.253Z",
+  "generatedAt": "2026-12-18T20:23:55.556Z",
   "count": 8,
   "items": [
+    {
+      "source": "dazed",
+      "sourceUrl": "https://www.dazeddigital.com/rss",
+      "title": "A new generation is reclaiming the Bedouin tattoos that inspired Dune",
+      "link": "https://www.dazeddigital.com/beauty/article/71568/1/the-history-of-dune-part-three-bedouin-tattoo-trend?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-new-generation-is-reclaiming-the-bedouin-tattoos-that-inspired-dune",
+      "date": "2026-12-18T15:15:00.000Z",
+      "timestamp": 1797606900000,
+      "excerpt": "Following her transformation into the Fremen Reverend Mother in Dune: Part Two, Lady Jessica (played by Rebecca Ferguson) tattoos her face. The markings include a circle at the centre of the forehead, a straight line on the chin and the Bene Gesserit read more raquo;",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461899.jpeg"
+    },
     {
       "source": "dazed",
       "sourceUrl": "https://www.dazeddigital.com/rss",
@@ -71,16 +81,6 @@
       "timestamp": 1797505800000,
       "excerpt": "What began as a loose network of bedroom producers and hyper-online musical experimentation is now finding its way onto festival lineups, major label rosters and end-of-year lists. Among the artists leading this charge are ear, Bassvictim, read more raquo;",
       "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461815.jpg"
-    },
-    {
-      "source": "dazed",
-      "sourceUrl": "https://www.dazeddigital.com/rss",
-      "title": "The Palestinian sisters finding ethical dupes for your fave beauty products",
-      "link": "https://www.dazeddigital.com/beauty/article/71545/1/sisters-war-crime-dupes-favourite-beauty-products-palestine-brands-to-boycott?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-palestinian-sisters-finding-ethical-dupes-for-your-fave-beauty-products",
-      "date": "2026-12-16T14:11:00.000Z",
-      "timestamp": 1797430260000,
-      "excerpt": "Cruelty-free make-up is a no-brainer for most buyers. That little bunny on the bottom of the jar, signalling that a product hasn’t been tested on animals, makes many of us feel like we’re making a good choice. But what does “cruelty-free” actually mean? Should our understandin...",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461780.JPG"
     }
   ]
 }
