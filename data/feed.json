@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-24T00:01:41.363Z",
+  "generatedAt": "2026-12-24T11:14:57.340Z",
   "count": 8,
   "items": [
+    {
+      "source": "dazed",
+      "sourceUrl": "https://www.dazeddigital.com/rss",
+      "title": "The 10 most-read fashion stories of 2026",
+      "link": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-most-read-fashion-stories-of-2026",
+      "date": "2026-12-24T09:00:00.000Z",
+      "timestamp": 1798102800000,
+      "excerpt": "Just when we think we know the Dazed audience, you continue to surprise us. This year, our most-read stories ranged from the Winter Olympics to the White House Correspondents’ Dinner. The top 10 articles took us on a world tour – from Haiti to Iceland, Venice to Palestine – wi...",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1450/1/1451240.jpg"
+    },
     {
       "source": "dazed",
       "sourceUrl": "https://www.dazeddigital.com/rss",
@@ -71,16 +81,6 @@
       "timestamp": 1797960960000,
       "excerpt": "When Arsenal player Eberechi Eze steps off the pitch, any lingering mid-season pressures fade into calming moments with his family. “I love football and I love playing it, but sometimes it’s nice to step out of that world and enjoy whatever life has given me on that day,” he t...",
       "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/2/1462005.jpg"
-    },
-    {
-      "source": "dazed",
-      "sourceUrl": "https://www.dazeddigital.com/rss",
-      "title": "How clever became the new cool",
-      "link": "https://www.dazeddigital.com/life-culture/article/71561/1/2026-clever-became-the-new-cool-dua-lipa-ai-intelligence-intellectual?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-clever-became-the-new-cool",
-      "date": "2026-12-22T10:47:00.000Z",
-      "timestamp": 1797936420000,
-      "excerpt": "Historically, there’s been little overlap between coolness and cleverness. Generally speaking, being ‘cool’ has involved performative disaffiliation from anything remotely earnest or effortful, while nobody has ever wanted to be branded a nerd. Sure, real heads know that many...",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461863.png"
     }
   ]
 }
