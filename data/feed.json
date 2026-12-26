@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-26T05:10:42.031Z",
+  "generatedAt": "2026-12-26T14:45:58.532Z",
   "count": 8,
   "items": [
+    {
+      "source": "dazed",
+      "sourceUrl": "https://www.dazeddigital.com/rss",
+      "title": "For SS27, iets frans... explores the creative lives of the surf community",
+      "link": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community",
+      "date": "2026-12-26T08:05:00.000Z",
+      "timestamp": 1798272300000,
+      "excerpt": "It’s hard to imagine a better example of ‘flow state’ than surfing. Catching waves across the world, surfers have to cultivate a natural sense of how to move with the water. But it’s not only the physical aspects of the sport that can put them in a flow state. As iets frans…,...",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461769.jpg"
+    },
     {
       "source": "dazed",
       "sourceUrl": "https://www.dazeddigital.com/rss",
@@ -71,16 +81,6 @@
       "timestamp": 1798031100000,
       "excerpt": "This story is taken from the winter 2026 issue of Dazed, which is on sale internationally from November 26. Pre-order a copy of the magazine here. read more raquo; nbsp;nbsp;nbsp;nbsp; View Gallery (4 images)nbsp;",
       "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/2/1462048.jpg"
-    },
-    {
-      "source": "dazed",
-      "sourceUrl": "https://www.dazeddigital.com/rss",
-      "title": "The 20 most important celebrity beauty looks of 2026, ranked",
-      "link": "https://www.dazeddigital.com/beauty/article/71475/1/20-important-celebrity-beauty-looks-2026-ranked-doechii-zendaya-alysa-liu?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-most-important-celebrity-beauty-looks-of-2026-ranked",
-      "date": "2026-12-23T08:01:00.000Z",
-      "timestamp": 1798012860000,
-      "excerpt": "In the wake of the AI boom, as artists fight to preserve their authenticity and creative freedom, the tide has (unsurprisingly) turned away from homogeneous beauty standards. Whether by accident or by design, musicians are leading the charge, with actors and athletes following...",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461993.png"
     }
   ]
 }
